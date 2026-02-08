@@ -1,0 +1,12 @@
+{
+    "name": "wordpress-netlify-static",
+    "version": "1.0.0",
+    "description": "Static site generator for WordPress to Netlify sync",
+    "scripts": {
+        "build": "node build.js"
+    },
+    "dependencies": {
+        "node-fetch": "^2.6.7",
+        "fs-extra": "^10.0.0"
+    }
+}
